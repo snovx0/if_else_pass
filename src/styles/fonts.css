@@ -1,0 +1,64 @@
+/* src/fonts.css */
+
+/* ============================================
+   1. ОСНОВНОЙ ШРИФТ - MTS Wide Medium
+      Для ключевых сообщений в коммуникации
+   ============================================ */
+@font-face {
+    font-family: 'MTS Wide';
+    src: url('../assets/fonts/MTS-Wide-Medium.otf') format('opentype'),
+         url('../assets/fonts/MTS-Wide-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ============================================
+   2. ДОПОЛНИТЕЛЬНЫЙ ШРИФТ - MTS Wide Regular
+      Для дополнительных/поясняющих сообщений
+   ============================================ */
+@font-face {
+    font-family: 'MTS Wide';
+    src: url('../assets/fonts/MTS-Wide-Regular.otf') format('opentype'),
+         url('../assets/fonts/MTS-Wide-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ============================================
+   3. НАБОРНЫЙ ШРИФТ - MTS Text Regular
+      Для объёмных текстов, с небольшим кеглем
+   ============================================ */
+@font-face {
+    font-family: 'MTS Text';
+    src: url('../assets/fonts/MTS-Text-Regular.otf') format('opentype'),
+         url('../assets/fonts/MTS-Text-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ============================================
+   4. НАБОРНЫЙ ШРИФТ - MTS Compact Regular
+      Для дисклеймеров и текстов в рекламных буклетах
+   ============================================ */
+@font-face {
+    font-family: 'MTS Compact';
+    src: url('../assets/fonts/MTS-Compact-Regular.otf') format('opentype'),
+         url('../assets/fonts/MTS-Compact-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ============================================
+   Fallback шрифты
+   ============================================ */
+
+/* Основное семейство для всего сайта */
+:root {
+    --font-primary: 'MTS Wide', system-ui, -apple-system, sans-serif;
+    --font-secondary: 'MTS Text', 'MTS Wide', system-ui, sans-serif;
+    --font-compact: 'MTS Compact', 'MTS Text', 'MTS Wide', system-ui, sans-serif;
+}
